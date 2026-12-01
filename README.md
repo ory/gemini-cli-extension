@@ -101,6 +101,10 @@ npx -y -p @ory/gemini-cli ory-gemini permissions   # native allowed/blocked stat
 
 Then a denied tool is actually blocked and Gemini shows why.
 
+### Sub-agents
+
+Gemini CLI has no sub-agent hook, and a hook payload names neither the tool call nor the agent making it. The extension registers a sub-agent, named by `agent_name`, each time an `invoke_agent` call is allowed. The sub-agent's own tool calls are checked and recorded as the parent's.
+
 ## Connect to Ory Agent Security
 
 <!-- BEGIN GENERATED connect -->
