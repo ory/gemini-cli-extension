@@ -1,6 +1,6 @@
 {
   "name": "ory",
-  "version": "1.13.0",
+  "version": "1.14.1",
   "description": "Ory authentication, authorization, and activity auditing for Gemini CLI",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
